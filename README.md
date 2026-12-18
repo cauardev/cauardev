@@ -67,5 +67,5 @@
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=cauardev&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=1c1c1c&hide_border=false&border_color=30363d&custom_title=Caua's%20Contribution%20Graph" alt="Cauã's Contribution Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=cauardev&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=1c1c1c&hide_border=false" alt="Contribution Graph" />
 </p>
