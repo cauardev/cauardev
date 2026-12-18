@@ -1,92 +1,68 @@
 <div align="center">
-  <img src="assets/caua-banner.png" alt="Welcome to Cauã's GitHub" width="100%" />
+  <img src="./assets/caua-banner.png" alt="Welcome to Cauã's GitHub" width="100%" />
   <br />
-  <p>
-    <strong>Computer Science Student</strong> &nbsp;|&nbsp;
-    <strong>Backend Development</strong> &nbsp;|&nbsp;
-    <strong>Java</strong>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/cafubira">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:contato.cauarobs@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/cauardev">
-      <img src="https://img.shields.io/badge/GitHub-cauardev-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
-</div>About Me
-Hey there! I'm Cauã, a Computer Science student at Universidade Vila Velha (UVV), Brazil.
-
-I'm building my path in software development, with a primary focus on Backend Development and Java. I enjoy learning how applications work, solving problems, building practical projects, and improving my code step by step.
-
-I'm currently strengthening my foundations in Java, Object-Oriented Programming, SQL, PostgreSQL, Spring Boot, and REST APIs. I'm also interested in Cybersecurity, especially application security and the path toward Pentest and Red Team.
-- 🎓 Computer Science at UVV (2026–2030)
-- 📍 Espírito Santo, Brazil
-- 💻 Main focus: Backend Development with Java
-- 🔐 Exploring: Cybersecurity and application security
-- 🌱 Always learning and building projects
-Tech Stack
-Technologies I'm studying, using, or getting familiar with — not all at an advanced level.
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,spring,postgres,html,css,js,git,github,docker,aws&theme=dark" alt="Technologies: Java, Python, C, Spring, PostgreSQL, HTML, CSS, JavaScript, Git, GitHub, Docker and AWS" />
-</div>Current Focus
-- Java and Object-Oriented Programming
-- SQL and relational databases
-- PostgreSQL
-- Spring Boot and REST APIs
-- Git and GitHub
-- Software engineering fundamentals
-Areas of Interest
-- Backend Development
-- Software Engineering
-- Cybersecurity
-- Application Security (AppSec)
-- Pentest and Red Team
-Featured Projects
-CRM de Clientes — Java
-A command-line application built with Java to manage customer records.
-- Create, read, update, and delete customer records (CRUD)
-- Input validation and business rules
-- Focus on code organization and clean structure
-- Runs in the terminal; currently does not use a database
-Pro Futsal Cup — Python
-A Discord bot project for managing a virtual futsal league and player auctions.
-- Discord bot automation and commands
-- User roles and permission management
-- SQLite for data persistence
-- Automated tests
-Projeto Arca — Collaborative Project
-A team project related to animal registration and animal welfare, connected to an initiative from the Prefeitura da Serra.
-- Collaborative development and solution organization
-- Contact with Java and project integration
-Currently Learning
-I'm following a learning path focused on building a solid software development foundation before moving into more specialized topics.
-- Strengthening Java and OOP
-- Building backend applications with Spring Boot
-- Working with SQL and PostgreSQL
-- Learning software testing practices
-- Improving technical English
-- Gradually building foundations in Linux, networking, and cybersecurity
-Connect With Me
-<div align="center">
-  <a href="https://github.com/cauardev">
-    <img src="https://img.shields.io/badge/GitHub-cauardev-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <p><strong>COMPUTER SCIENCE STUDENT&nbsp; · &nbsp;BACKEND DEVELOPMENT</strong></p>
+  <p>Learning by building. Improving with every project.</p>
   <a href="https://www.linkedin.com/in/cafubira">
-    <img src="https://img.shields.io/badge/LinkedIn-cafubira-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:contato.cauarobs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-contato.cauarobs-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</div>GitHub Stats
+  <a href="https://github.com/cauardev">
+    <img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>About Me
+Hi, I'm Cauã, a Computer Science student at Universidade Vila Velha (UVV), Brazil.
+
+I'm building my path in software development, with a current focus on Backend Development. I enjoy understanding how applications work, solving problems, and turning what I study into practical projects.
+
+My main technologies of focus are Java with Spring, Python, and PostgreSQL. I'm continuously strengthening my foundations in Object-Oriented Programming, databases, REST APIs, and software engineering.
+
+I'm also interested in Cybersecurity, especially application security and the path toward penetration testing and Red Team.
+Tech Stack
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cauardev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" alt="Cauã's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cauardev&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Most used languages" />
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring-111111?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</div><p align="center"><sub>Technologies I'm currently studying and applying in projects — not a claim of advanced expertise.</sub></p>Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cauardev/crm-clientes-java">CRM de Clientes</a></h3>
+      <p><sub>JAVA&nbsp; · &nbsp;OBJECT-ORIENTED PROGRAMMING</sub></p>
+      <p>A command-line customer management application built with Java. It includes CRUD operations, input validation, business rules, file-based persistence, and a layered structure.</p>
+      <p><sub>Built without a framework or database — focused on Java fundamentals and code organization.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cauardev/projeto-arca-gp8">Projeto ARCA</a></h3>
+      <p><sub>COLLABORATIVE PROJECT&nbsp; · &nbsp;JAVA / SPRING&nbsp; · &nbsp;POSTGRESQL</sub></p>
+      <p>A collaborative animal registration and welfare platform connected to an initiative for the Municipality of Serra, ES. I contributed to the team's development and solution organization.</p>
+      <p><sub>Project repository documents a Spring Boot backend and PostgreSQL database.</sub></p>
+    </td>
+  </tr>
+</table>Other Project
+Pro Futsal Cup · Python, Discord bot, SQLite
+A personal project focused on automating a virtual futsal league, managing commands and user permissions, and storing application data.
+Currently Learning
+- Strengthening Java and Object-Oriented Programming.
+- Building backend applications with Spring Boot.
+- Working with SQL and PostgreSQL.
+- Improving API design and software testing fundamentals.
+- Developing my Python skills through practical projects.
+- Improving my technical English.
+Connect With Me
+<div align="center">
+  <a href="https://www.linkedin.com/in/cafubira">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:contato.cauarobs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>GitHub Activity
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cauardev&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&hide_border=true" alt="Cauã's GitHub contribution activity graph" />
 </div><div align="center">
-  <img src="https://streak-stats.demolab.com?user=cauardev&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub contribution streak" />
-</div><div align="center">
-  <i>“Keep learning. Keep building. Keep improving.”</i>
+  <sub><i>“Build with purpose. Learn without limits.”</i></sub>
 </div>
