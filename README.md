@@ -1,72 +1,92 @@
-<h1 align="center">Cauã Robson</h1>
+<div align="center">
+  <img src="assets/caua-banner.png" alt="Welcome to Cauã's GitHub" width="100%" />
+  <br />
+  <p>
+    <strong>Computer Science Student</strong> &nbsp;|&nbsp;
+    <strong>Backend Development</strong> &nbsp;|&nbsp;
+    <strong>Java</strong>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/cafubira">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:contato.cauarobs@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/cauardev">
+      <img src="https://img.shields.io/badge/GitHub-cauardev-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>About Me
+Hey there! I'm Cauã, a Computer Science student at Universidade Vila Velha (UVV), Brazil.
 
-<p align="center">
-  Backend Developer · Java &amp; Spring Ecosystem
-  <br/>
-  Computer Science student with a growing focus on cybersecurity
-</p>
+I'm building my path in software development, with a primary focus on Backend Development and Java. I enjoy learning how applications work, solving problems, building practical projects, and improving my code step by step.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cau%C3%A3robson">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+I'm currently strengthening my foundations in Java, Object-Oriented Programming, SQL, PostgreSQL, Spring Boot, and REST APIs. I'm also interested in Cybersecurity, especially application security and the path toward Pentest and Red Team.
+- 🎓 Computer Science at UVV (2026–2030)
+- 📍 Espírito Santo, Brazil
+- 💻 Main focus: Backend Development with Java
+- 🔐 Exploring: Cybersecurity and application security
+- 🌱 Always learning and building projects
+Tech Stack
+Technologies I'm studying, using, or getting familiar with — not all at an advanced level.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,spring,postgres,html,css,js,git,github,docker,aws&theme=dark" alt="Technologies: Java, Python, C, Spring, PostgreSQL, HTML, CSS, JavaScript, Git, GitHub, Docker and AWS" />
+</div>Current Focus
+- Java and Object-Oriented Programming
+- SQL and relational databases
+- PostgreSQL
+- Spring Boot and REST APIs
+- Git and GitHub
+- Software engineering fundamentals
+Areas of Interest
+- Backend Development
+- Software Engineering
+- Cybersecurity
+- Application Security (AppSec)
+- Pentest and Red Team
+Featured Projects
+CRM de Clientes — Java
+A command-line application built with Java to manage customer records.
+- Create, read, update, and delete customer records (CRUD)
+- Input validation and business rules
+- Focus on code organization and clean structure
+- Runs in the terminal; currently does not use a database
+Pro Futsal Cup — Python
+A Discord bot project for managing a virtual futsal league and player auctions.
+- Discord bot automation and commands
+- User roles and permission management
+- SQLite for data persistence
+- Automated tests
+Projeto Arca — Collaborative Project
+A team project related to animal registration and animal welfare, connected to an initiative from the Prefeitura da Serra.
+- Collaborative development and solution organization
+- Contact with Java and project integration
+Currently Learning
+I'm following a learning path focused on building a solid software development foundation before moving into more specialized topics.
+- Strengthening Java and OOP
+- Building backend applications with Spring Boot
+- Working with SQL and PostgreSQL
+- Learning software testing practices
+- Improving technical English
+- Gradually building foundations in Linux, networking, and cybersecurity
+Connect With Me
+<div align="center">
+  <a href="https://github.com/cauardev">
+    <img src="https://img.shields.io/badge/GitHub-cauardev-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/cafubira">
+    <img src="https://img.shields.io/badge/LinkedIn-cafubira-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:contato.cauarobs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-contato.cauarobs-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
----
-
-## About
-
-I'm Cauã, an 18-year-old Computer Science student based in Espírito Santo, Brazil. I focus on backend engineering with **Java** and **Spring Boot**, designing RESTful APIs and persistence layers backed by **PostgreSQL**.
-
-I'm also studying **cybersecurity**, with the goal of building systems that are secure by design, not just functional.
-
----
-
-## Core Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,aws&theme=dark&perline=4" alt="Java, Spring, PostgreSQL, AWS"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-</p>
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/cauardev">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=cauardev&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&title_color=6DB33F&icon_color=6DB33F" alt="GitHub statistics"/>
-  </a>
-  <a href="https://github.com/cauardev">
-    <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=cauardev&layout=compact&langs_count=8&hide_border=true&theme=github_dark&title_color=6DB33F" alt="Most used languages"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cauardev&theme=github-dark&hide_border=true&ring=6DB33F&fire=6DB33F&currStreakLabel=6DB33F" alt="Commit streak"/>
-</p>
-
----
-
-## Featured Projects
-
-**[CRM: Customer Management System](https://github.com/cauardev/crm-clientes-java)**
-Console-based CRM implementing full CRUD operations, input validation, and a layered architecture. Built in plain Java, with no frameworks, to reinforce clean-code and OOP fundamentals.
-
-**[ARCA](https://github.com/arthuralbefaro/projeto-arca-gp8)**
-Animal welfare management system for the Municipality of Serra. Exposes a REST API built with Django REST Framework, persists data in PostgreSQL, and includes a Next.js/React client.
-
----
-
-<p align="center">
-  <sub>Building secure, maintainable backend systems.</sub>
-</p>
+</div>GitHub Stats
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cauardev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" alt="Cauã's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cauardev&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Most used languages" />
+</div><div align="center">
+  <img src="https://streak-stats.demolab.com?user=cauardev&theme=dark&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="GitHub contribution streak" />
+</div><div align="center">
+  <i>“Keep learning. Keep building. Keep improving.”</i>
+</div>
