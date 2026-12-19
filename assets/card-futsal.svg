@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164">
+  <rect x="0.5" y="0.5" width="839" height="163" rx="6" fill="#000000" stroke="#30363d" stroke-width="1" />
+
+  <text x="32" y="34" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">PROJETO PESSOAL</text>
+
+  <rect x="668" y="18" width="68" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="702" y="34" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Python</text>
+
+  <rect x="744" y="18" width="64" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="776" y="34" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">SQLite</text>
+
+  <text x="32" y="66" fill="#ffffff" font-size="20" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Pro Futsal Cup</text>
+
+  <text x="32" y="96" fill="#c9d1d9" font-size="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <tspan x="32" dy="0">Bot de Discord em Python para gerenciar liga de futebol virtual e automatizar fluxos,</tspan>
+    <tspan x="32" dy="22">com controle de usuários, permissões (admin e jogadores) e persistência em SQLite.</tspan>
+  </text>
+
+  <text x="32" y="143" fill="#8b949e" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Automação de processos · Testes automatizados</text>
+</svg>

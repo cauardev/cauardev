@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164">
+  <rect x="0.5" y="0.5" width="839" height="163" rx="6" fill="#000000" stroke="#30363d" stroke-width="1" />
+
+  <text x="32" y="34" fill="#8b949e" font-size="11" font-weight="600" letter-spacing="1.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">PROJETO INDIVIDUAL</text>
+
+  <rect x="752" y="18" width="56" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1" />
+  <text x="780" y="34" text-anchor="middle" fill="#e6edf3" font-size="11.5" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Java</text>
+
+  <text x="32" y="66" fill="#ffffff" font-size="20" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">CRM de Clientes em Java</text>
+
+  <text x="32" y="96" fill="#c9d1d9" font-size="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <tspan x="32" dy="0">Aplicação de terminal para gerenciamento de clientes com operações CRUD (cadastro,</tspan>
+    <tspan x="32" dy="22">consulta, atualização e remoção), validações, regras de negócio e Clean Code.</tspan>
+  </text>
+
+  <text x="32" y="143" fill="#8b949e" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Sem banco de dados integrado · Execução via linha de comando</text>
+</svg>
