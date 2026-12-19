@@ -4,24 +4,26 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cafubira">
-    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn de Cauã" />
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:contato.cauarobs@gmail.com">
-    <img src="https://img.shields.io/badge/E--MAIL-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail para Cauã" />
+    <img src="https://img.shields.io/badge/E--MAIL-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="E-mail" />
   </a>
 </p>
 
----
+<br />
 
-<h2 align="center">Sobre mim</h2>
+<h3 align="center"><i><b>Sobre mim</b></i></h3>
 
-<p align="left">
-  Olá, sou <b>Cauã Robson Candeias Altino</b>, estudante de Ciência da Computação na Universidade Vila Velha (UVV). Estou construindo minha trajetória em desenvolvimento de software com foco em <b>Desenvolvimento Backend</b>, estudando <b>Java</b>, <b>Spring Boot</b>, <b>Python</b> e <b>PostgreSQL</b> por meio da graduação e de projetos práticos. Tenho também interesse futuro na área de <b>Cibersegurança</b>.
+<p align="center">
+  Olá! Sou <i><b>Cauã Robson Candeias Altino</b></i>, estudante de <b>Ciência da Computação</b> na <b>Universidade Vila Velha (UVV)</b>.
+  Estou construindo minha base em <b>Desenvolvimento Backend</b> com foco em <b>Java</b>, <b>Spring Boot</b>, <b>Python</b> e <b>PostgreSQL</b>,
+  desenvolvendo projetos práticos durante a graduação e cultivando interesse futuro em <b>Cibersegurança</b>.
 </p>
 
----
+<br />
 
-<h2 align="center">Tecnologias</h2>
+<h3 align="center"><i><b>Tecnologias</b></i></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JAVA-000000?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
@@ -30,55 +32,65 @@
   <img src="https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
 </p>
 
----
+<br />
 
-<h2 align="center">Projetos em destaque</h2>
+<h3 align="center"><i><b>Projetos</b></i></h3>
 
-<table width="100%">
-  <tr>
-    <td>
-      <h3><a href="https://github.com/cauardev/crm-clientes-java">CRM de Clientes em Java</a></h3>
-      <p>Aplicação individual executada via terminal para gerenciamento de clientes, contemplando cadastro, consulta, atualização e remoção (operações CRUD), além de validações, regras de negócio e organização de código com preocupação em Clean Code. O projeto não possui banco de dados integrado.</p>
-      <p><sub><b>Tecnologia:</b> Java</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>Pro Futsal Cup</h3>
-      <p>Bot de Discord desenvolvido em Python para gerenciamento de uma liga de futebol virtual e automação de processos. Inclui gerenciamento de usuários, controle de permissões (cargos administrativos e de jogadores), persistência de dados em SQLite e testes automatizados.</p>
-      <p><sub><b>Tecnologias:</b> Python · SQLite</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>Projeto Arca (GP8)</h3>
-      <p>Projeto colaborativo voltado ao cadastro de animais e às iniciativas de bem-estar animal da Prefeitura da Serra. Minha participação envolveu contato com Java, desenvolvimento, organização e integração da solução.</p>
-      <p><sub><b>Tecnologia envolvida:</b> Java</sub></p>
-    </td>
-  </tr>
-</table>
+<h4><a href="https://github.com/cauardev/crm-clientes-java"><i><b>CRM de Clientes em Java</b></i></a></h4>
 
----
+<p>
+  Aplicação individual de terminal para gerenciamento de clientes com operações <b>CRUD</b> (cadastro, consulta, atualização e remoção), validações, regras de negócio e organização de código voltada a <b>Clean Code</b>. <b>Não possui banco de dados integrado.</b>
+</p>
 
-<h2 align="center">Formação acadêmica</h2>
+<p>
+  <b>Tecnologia:</b> <code>Java</code>
+</p>
 
-<p align="left">
-  <b>Ciência da Computação</b> — Universidade Vila Velha (UVV)<br />
-  2026–2030 · Turno matutino<br />
+<br />
+
+<h4><i><b>Pro Futsal Cup</b></i></h4>
+
+<p>
+  Bot de Discord desenvolvido em <b>Python</b> para gerenciamento de uma liga de futebol virtual e automação de processos. Inclui gerenciamento de usuários, controle de permissões (cargos administrativos e de jogadores), persistência em <b>SQLite</b> e <b>testes automatizados</b>.
+</p>
+
+<p>
+  <b>Tecnologias:</b> <code>Python</code> &nbsp;·&nbsp; <code>SQLite</code>
+</p>
+
+<br />
+
+<h4><i><b>Projeto Arca (GP8)</b></i></h4>
+
+<p>
+  Projeto colaborativo voltado ao cadastro de animais e às iniciativas de bem-estar animal da <b>Prefeitura da Serra</b>. Participação envolvendo contato com <b>Java</b>, desenvolvimento, organização e integração da solução.
+</p>
+
+<p>
+  <b>Tecnologia envolvida:</b> <code>Java</code>
+</p>
+
+<br />
+
+<h3 align="center"><i><b>Formação acadêmica</b></i></h3>
+
+<p align="center">
+  <b>Ciência da Computação</b> — <b>Universidade Vila Velha (UVV)</b><br />
+  <b>2026–2030</b> · Turno <b>matutino</b><br />
   Vila Velha, Espírito Santo, Brasil
 </p>
 
----
+<br />
 
-<h2 align="center">Estatísticas do GitHub</h2>
+<h3 align="center"><i><b>Estatísticas</b></i></h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cauardev&amp;show_icons=true&amp;hide_border=false&amp;border_radius=6&amp;bg_color=000000&amp;border_color=30363d&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;ring_color=ffffff&amp;locale=pt-br&amp;custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas do GitHub de cauardev" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=cauardev&amp;background=000000&amp;border=30363d&amp;stroke=30363d&amp;ring=ffffff&amp;fire=ffffff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;currStreakLabel=ffffff&amp;sideLabels=ffffff&amp;dates=8b949e&amp;border_radius=6&amp;locale=pt_BR" alt="Sequência de contribuições no GitHub de cauardev" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cauardev&amp;show_icons=true&amp;hide_border=false&amp;border_radius=6&amp;bg_color=000000&amp;border_color=30363d&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;ring_color=ffffff&amp;locale=pt-br&amp;custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=cauardev&amp;background=000000&amp;border=30363d&amp;stroke=30363d&amp;ring=ffffff&amp;fire=ffffff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;currStreakLabel=ffffff&amp;sideLabels=ffffff&amp;dates=8b949e&amp;border_radius=6&amp;locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
----
+<br />
 
 <p align="center">
-  <sub>Aprender pelos fundamentos, construir com clareza e evoluir a cada projeto.</sub>
+  <i>Aprender pelos fundamentos, construir com clareza e evoluir a cada projeto.</i>
 </p>
