@@ -42,14 +42,8 @@
 
 <p align="left">
   <a href="https://github.com/cauardev/crm-clientes-java">
-    <img src="./assets/btn-ver-repositorio.svg" width="226" alt="Ver repositório do CRM de Clientes em Java" />
+    <img src="./assets/btn-ver-repositorio.svg" width="160" alt="Ver repositório do CRM de Clientes em Java" />
   </a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/card-futsal.svg" width="100%" alt="Pro Futsal Cup" />
 </p>
 
 <br />
@@ -58,11 +52,18 @@
   <img src="./assets/card-arca.svg" width="100%" alt="Projeto Arca (GP8)" />
 </p>
 
+<!-- Substitua a URL abaixo pelo link exato do repositório do Projeto Arca -->
+<p align="left">
+  <a href="https://github.com/cauardev?tab=repositories">
+    <img src="./assets/btn-ver-repositorio.svg" width="160" alt="Ver repositório do Projeto Arca (GP8)" />
+  </a>
+</p>
+
 <br />
 
 <p align="center">
   <a href="https://github.com/cauardev?tab=repositories">
-    <img src="./assets/btn-repositorios.svg" width="278" alt="Ver todos os repositórios no GitHub" />
+    <img src="./assets/btn-repositorios.svg" width="222" alt="Ver todos os repositórios no GitHub" />
   </a>
 </p>
 
