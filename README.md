@@ -85,7 +85,3 @@
 </p>
 
 <br />
-
-<p align="center">
-  <i>Aprender pelos fundamentos, construir com clareza e evoluir a cada projeto.</i>
-</p>
