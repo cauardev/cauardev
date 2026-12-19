@@ -36,69 +36,71 @@
 
 <h3 align="center"><i><b>Projetos</b></i></h3>
 
-<blockquote>
-  <p><b><i>CRM de Clientes em Java</i></b></p>
-  <p>
-    Aplicação individual de terminal para gerenciamento de clientes com operações <b>CRUD</b> (cadastro, consulta, atualização e remoção), validações, regras de negócio e organização de código voltada a <b>Clean Code</b>. <b>Não possui banco de dados integrado.</b>
-  </p>
-  <p>
-    <b>Tecnologia:</b> <code>Java</code>
-  </p>
-  <p>
-    <a href="https://github.com/cauardev/crm-clientes-java">
-      <img height="24" src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do CRM de Clientes em Java" />
-    </a>
-  </p>
-</blockquote>
+<table>
+  <thead>
+    <tr>
+      <th align="left">Projeto</th>
+      <th align="left">Descrição</th>
+      <th align="center">Tecnologias</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b><i>CRM de Clientes em Java</i></b></td>
+      <td>Aplicação individual de terminal para gerenciamento de clientes com operações <b>CRUD</b> (cadastro, consulta, atualização e remoção), validações, regras de negócio e foco em <b>Clean Code</b>. <b>Sem banco de dados integrado.</b></td>
+      <td align="center"><code>Java</code></td>
+    </tr>
+    <tr>
+      <td><b><i>Pro Futsal Cup</i></b></td>
+      <td>Bot de Discord em <b>Python</b> para gerenciamento de liga de futebol virtual e automação de processos, com controle de usuários e permissões (cargos administrativos e de jogadores), persistência em <b>SQLite</b> e <b>testes automatizados</b>.</td>
+      <td align="center"><code>Python</code><br /><code>SQLite</code></td>
+    </tr>
+    <tr>
+      <td><b><i>Projeto Arca (GP8)</i></b></td>
+      <td>Projeto colaborativo voltado ao cadastro de animais e às iniciativas de bem-estar animal da <b>Prefeitura da Serra</b>. Participação envolvendo contato com <b>Java</b>, desenvolvimento, organização e integração da solução.</td>
+      <td align="center"><code>Java</code></td>
+    </tr>
+  </tbody>
+</table>
 
-<br />
-
-<blockquote>
-  <p><b><i>Pro Futsal Cup</i></b></p>
-  <p>
-    Bot de Discord desenvolvido em <b>Python</b> para gerenciamento de uma liga de futebol virtual e automação de processos. Inclui gerenciamento de usuários, controle de permissões (cargos administrativos e de jogadores), persistência em <b>SQLite</b> e <b>testes automatizados</b>.
-  </p>
-  <p>
-    <b>Tecnologias:</b> <code>Python</code> &nbsp;·&nbsp; <code>SQLite</code>
-  </p>
-  <!-- Quando confirmar o link real do repositório, remova o comentário abaixo e substitua o endereço:
-  <p>
-    <a href="COLE_AQUI_O_LINK_DO_PRO_FUTSAL_CUP">
-      <img height="24" src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do Pro Futsal Cup" />
-    </a>
-  </p>
+<p align="center">
+  <a href="https://github.com/cauardev/crm-clientes-java">
+    <img height="26" src="https://img.shields.io/badge/CRM%20%C2%B7%20VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do CRM de Clientes em Java" />
+  </a>
+  <a href="COLE_AQUI_O_LINK_DO_PROJETO_ARCA">
+    <img height="26" src="https://img.shields.io/badge/ARCA%20%C2%B7%20VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do Projeto Arca (GP8)" />
+  </a>
+  <!-- Quando confirmar o link real do Pro Futsal Cup, remova este comentário e cole a URL:
+  <a href="COLE_AQUI_O_LINK_DO_PRO_FUTSAL_CUP">
+    <img height="26" src="https://img.shields.io/badge/PRO%20FUTSAL%20CUP%20%C2%B7%20VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do Pro Futsal Cup" />
+  </a>
   -->
-</blockquote>
-
-<br />
-
-<blockquote>
-  <p><b><i>Projeto Arca (GP8)</i></b></p>
-  <p>
-    Projeto colaborativo voltado ao cadastro de animais e às iniciativas de bem-estar animal da <b>Prefeitura da Serra</b>. Participação envolvendo contato com <b>Java</b>, desenvolvimento, organização e integração da solução.
-  </p>
-  <p>
-    <b>Tecnologia envolvida:</b> <code>Java</code>
-  </p>
-  <p>
-    <!-- Substitua pelo link real do repositório do Projeto Arca antes de publicar -->
-    <a href="COLE_AQUI_O_LINK_DO_PROJETO_ARCA">
-      <img height="24" src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIO-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositório do Projeto Arca (GP8)" />
-    </a>
-  </p>
-</blockquote>
+</p>
 
 <br />
 
 <h3 align="center"><i><b>Formação acadêmica</b></i></h3>
 
-<blockquote>
-  <p>
-    <b><i>Ciência da Computação</i></b> — <b>Universidade Vila Velha (UVV)</b><br />
-    <b>2026–2030</b> &nbsp;·&nbsp; Turno <b>matutino</b><br />
-    Vila Velha, Espírito Santo, Brasil
-  </p>
-</blockquote>
+<table>
+  <thead>
+    <tr>
+      <th align="left">Curso</th>
+      <th align="left">Instituição</th>
+      <th align="center">Período</th>
+      <th align="center">Turno</th>
+      <th align="left">Local</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Ciência da Computação</b></td>
+      <td><b>Universidade Vila Velha (UVV)</b></td>
+      <td align="center"><b>2026–2030</b></td>
+      <td align="center"><b>Matutino</b></td>
+      <td>Vila Velha, ES — Brasil</td>
+    </tr>
+  </tbody>
+</table>
 
 <br />
 
