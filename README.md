@@ -54,7 +54,7 @@
 
 <!-- Substitua a URL abaixo pelo link exato do repositório do Projeto Arca -->
 <p align="left">
-  <a href="https://github.com/cauardev?tab=repositories">
+  <a href="https://github.com/cauardev/projeto-arca-gp8">
     <img src="./assets/btn-ver-repositorio.svg" width="160" alt="Ver repositório do Projeto Arca (GP8)" />
   </a>
 </p>
