@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" width="70%" alt="Welcome to Cauã's GitHub" />
+  <img src="./assets/banner.gif" width="85%" alt="i see you" />
 </p>
 
 <p align="center">
