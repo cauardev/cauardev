@@ -36,33 +36,33 @@
 
 <h3 align="center"><i><b>Projetos</b></i></h3>
 
-<h4 align="center"><i>01 &nbsp;·&nbsp; <a href="https://github.com/cauardev/crm-clientes-java">CRM de Clientes em Java</a></i> &nbsp;&nbsp; <kbd>Java</kbd></h4>
-
 <p align="center">
-  Aplicação individual de terminal para gerenciamento de clientes com operações <b>CRUD</b> (cadastro, consulta, atualização e remoção), validações, regras de negócio e organização de código voltada a <b>Clean Code</b>. <b>Sem banco de dados integrado.</b>
+  <img src="./assets/card-crm.svg" width="100%" alt="CRM de Clientes em Java" />
+</p>
+
+<p align="left">
+  <a href="https://github.com/cauardev/crm-clientes-java">
+    <img src="./assets/btn-ver-repositorio.svg" width="226" alt="Ver repositório do CRM de Clientes em Java" />
+  </a>
 </p>
 
 <br />
 
-<h4 align="center"><i>02 &nbsp;·&nbsp; Pro Futsal Cup</i> &nbsp;&nbsp; <kbd>Python</kbd> <kbd>SQLite</kbd></h4>
-
 <p align="center">
-  Bot de Discord desenvolvido em <b>Python</b> para gerenciamento de uma liga de futebol virtual e automação de processos, incluindo gerenciamento de usuários, controle de permissões (cargos administrativos e de jogadores), persistência em <b>SQLite</b> e <b>testes automatizados</b>.
+  <img src="./assets/card-futsal.svg" width="100%" alt="Pro Futsal Cup" />
 </p>
 
 <br />
 
-<h4 align="center"><i>03 &nbsp;·&nbsp; Projeto Arca (GP8)</i> &nbsp;&nbsp; <kbd>Java</kbd></h4>
-
 <p align="center">
-  Projeto colaborativo voltado ao cadastro de animais e às iniciativas de bem-estar animal da <b>Prefeitura da Serra</b>. Participação envolvendo contato com <b>Java</b>, desenvolvimento, organização e integração da solução.
+  <img src="./assets/card-arca.svg" width="100%" alt="Projeto Arca (GP8)" />
 </p>
 
 <br />
 
 <p align="center">
   <a href="https://github.com/cauardev?tab=repositories">
-    <img height="32" src="https://img.shields.io/badge/VER%20REPOSIT%C3%93RIOS-000000?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver repositórios de cauardev no GitHub" />
+    <img src="./assets/btn-repositorios.svg" width="278" alt="Ver todos os repositórios no GitHub" />
   </a>
 </p>
 
@@ -71,13 +71,7 @@
 <h3 align="center"><i><b>Formação acadêmica</b></i></h3>
 
 <p align="center">
-  <b><i>Ciência da Computação</i></b><br />
-  <b>Universidade Vila Velha (UVV)</b><br />
-  Vila Velha, Espírito Santo, Brasil
-</p>
-
-<p align="center">
-  <kbd>2026–2030</kbd> &nbsp; <kbd>Turno matutino</kbd>
+  <img src="./assets/card-formacao.svg" width="100%" alt="Ciência da Computação — Universidade Vila Velha (UVV), 2026–2030, turno matutino" />
 </p>
 
 <br />
