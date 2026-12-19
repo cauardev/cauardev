@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156">
+  <rect x="0.5" y="0.5" width="839" height="155" rx="6" fill="#000000" stroke="#30363d" stroke-width="1" />
+
+  <g transform="translate(28, 22)" fill="#8b949e">
+    <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />
+  </g>
+
+  <text x="52" y="36" fill="#f0f6fc" font-size="17.5" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Projeto Arca (GP8)</text>
+
+  <rect x="746" y="19" width="66" height="24" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <circle cx="761" cy="31" r="3.2" fill="#c9d1d9" />
+  <text x="770" y="35" fill="#e6edf3" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Java</text>
+
+  <text x="28" y="56" fill="#8b949e" font-size="11.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Prefeitura da Serra · equipe GP8</text>
+
+  <text x="28" y="83" fill="#c9d1d9" font-size="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <tspan x="28" dy="0">Sistema desenvolvido em equipe para cadastro de animais e apoio às ações</tspan>
+    <tspan x="28" dy="20">de bem-estar animal. Atuação com Java, organização e integração da solução.</tspan>
+  </text>
+
+  <line x1="28" y1="117" x2="812" y2="117" stroke="#21262d" stroke-width="1" />
+
+  <text x="28" y="139" fill="#6e7681" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">escopo:</text>
+  <text x="81.0" y="139" fill="#c9d1d9" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">colaborativo (GP8)</text>
+  <line x1="222.2" y1="129" x2="222.2" y2="142" stroke="#21262d" stroke-width="1" />
+  <text x="244.2" y="139" fill="#6e7681" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">atuação:</text>
+  <text x="303.9" y="139" fill="#c9d1d9" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Java / integração</text>
+  <line x1="438.5" y1="129" x2="438.5" y2="142" stroke="#21262d" stroke-width="1" />
+  <text x="460.5" y="139" fill="#6e7681" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">contexto:</text>
+  <text x="526.8" y="139" fill="#c9d1d9" font-size="11" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Prefeitura da Serra</text>
+</svg>
