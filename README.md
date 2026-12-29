@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/banner.gif" width="75%" alt="i see you" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/cafubira">
     <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge" alt="LinkedIn" />
   </a>
